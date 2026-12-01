@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wallet | Rechago</title>
+<link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="wallet">
+<div id="nav"></div>
+<main class="container" id="main">
+<h1>Wallet</h1>
+<div class="card" id="locked"><h2>Wallet is locked</h2><p class="muted">Enter your password to view your balance.</p>
+<form id="unlockForm"><label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password">
+<p class="err" id="uErr" role="alert"></p><button type="submit">Unlock</button></form></div>
+<div id="open" hidden><div class="tiles"><div class="tile">Wallet balance<b id="bal"></b></div><div class="tile">Reward coins<b id="coins"></b></div></div>
+<div class="card"><h2>Add money</h2><form id="addForm" novalidate><div class="chips" id="quick"></div><label for="amt">Amount (₹1 to ₹10,000)</label>
+<input id="amt" type="number" min="1" max="10000" step="1" inputmode="numeric"><p class="err" id="aErr" role="alert"></p><button type="submit">Add money</button></form></div>
+<button class="secondary" id="lockBtn">Lock wallet</button></div>
+</main>
+<div class="foot">&copy; Rechago &middot; Payments and recharges in this project are simulated.</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="js/common.js"></script>
+<script src="js/wallet.js"></script>
+</body>
+</html>

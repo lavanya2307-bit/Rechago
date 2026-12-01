@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recharge | Rechago</title>
+<link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="recharge">
+<div id="nav"></div>
+<main class="container" id="main">
+<h1>Mobile recharge</h1>
+
+<div class="card"><h2>1. Who are you recharging?</h2>
+<div id="recent"></div>
+<div class="row"><div><label for="mob">Mobile number</label><input id="mob" inputmode="numeric" maxlength="10" placeholder="10-digit mobile number" autocomplete="off"></div>
+<div><label for="circle">Circle</label><select id="circle"></select></div></div>
+<p class="err" id="numErr" role="alert"></p>
+<label id="opLabel">Operator (SIM provider)</label><div class="chips" id="ops" role="group" aria-labelledby="opLabel"></div></div>
+<div id="plansBox" hidden>
+<div class="hero" style="padding:1rem 1.2rem"><b id="sum"></b></div>
+<h2>2. Choose a plan</h2>
+<div class="row"><div><label for="q">Search plans</label><input id="q" type="search" placeholder="Name or benefit"></div>
+<div><label for="sort">Sort by</label><select id="sort"><option value="">Default</option><option value="asc">Price: low to high</option><option value="desc">Price: high to low</option><option value="val">Validity: longest first</option></select></div></div>
+<div class="chips" id="cats" role="group" aria-label="Category"></div>
+<p class="muted" id="count"></p><div class="grid" id="plans"></div></div>
+<dialog id="dlg" aria-labelledby="dTitle"><h2 id="dTitle">Confirm recharge</h2><div id="dBody"></div>
+<p class="err" id="dErr" role="alert"></p>
+<div class="row" style="margin-top:.8rem"><button id="dOk">Pay &amp; recharge</button><button class="secondary" id="dCancel">Cancel</button></div></dialog>
+</main>
+<div class="foot">&copy; Rechago &middot; Payments and recharges in this project are simulated.</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="js/common.js"></script>
+<script src="js/recharge.js"></script>
+</body>
+</html>

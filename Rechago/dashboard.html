@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard | Rechago</title>
+<link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="dashboard">
+<div id="nav"></div>
+<main class="container" id="main">
+<div class="hero"><h1 id="hello">Welcome</h1><p class="muted" id="acct"></p></div>
+<div class="tiles"><div class="tile">Wallet<b>Locked</b></div><div class="tile">Transactions<b id="tCount">0</b></div><div class="tile">Total recharged<b id="tTotal">₹0</b></div></div>
+<h2>Quick actions</h2>
+<div class="grid" style="margin-bottom:1rem">
+<a class="card" href="recharge.html"><b>Recharge</b><br><span class="muted">Browse sample plans</span></a>
+<a class="card" href="wallet.html"><b>Wallet</b><br><span class="muted">Unlock & add money</span></a>
+<a class="card" href="history.html"><b>History</b><br><span class="muted">Transactions & CSV</span></a>
+<a class="card" href="profile.html"><b>Profile</b><br><span class="muted">Edit display name</span></a>
+<a class="card" href="analytics.html"><b>Analytics</b><br><span class="muted">Activity summary</span></a></div>
+<div class="card"><h2>Recent activity</h2><div id="recent"></div></div>
+</main>
+<div class="foot">&copy; Rechago &middot; Payments and recharges in this project are simulated.</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="js/common.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

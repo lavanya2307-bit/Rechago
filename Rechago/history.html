@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>History | Rechago</title>
+<link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="history">
+<div id="nav"></div>
+<main class="container" id="main">
+<h1>Transaction history</h1>
+<div class="row"><div><label for="q">Search</label><input id="q" type="search" placeholder="Description or transaction ID"></div>
+<div><label for="type">Type</label><select id="type"><option value="">All</option><option value="recharge">Recharge</option><option value="credit">Money added</option></select></div>
+<button id="csv" class="secondary">Export CSV</button></div>
+<div class="card" style="margin-top:1rem"><div id="out"></div></div>
+</main>
+<div class="foot">&copy; Rechago &middot; Payments and recharges in this project are simulated.</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="js/common.js"></script>
+<script src="js/history.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Theme Studio | Rechago</title>
+<link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="themes">
+<div id="nav"></div>
+<main class="container" id="main">
+<h1>Theme Studio</h1><p class="muted">Pick a preset or your own accent colour. It is saved in this browser.</p>
+<div class="grid" id="presets"></div>
+<div class="card" style="margin-top:1rem"><h2>Heading font</h2><div class="chips" id="fonts"></div></div>
+<div class="card"><h2>Custom colour</h2><div class="row"><input type="color" id="color" value="#0369a1" aria-label="Custom accent colour"><button id="apply">Apply custom</button><button class="secondary" id="reset">Reset to Sky Blue</button></div></div>
+</main>
+<div class="foot">&copy; Rechago &middot; Payments and recharges in this project are simulated.</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="js/common.js"></script>
+<script src="js/themes.js"></script>
+</body>
+</html>

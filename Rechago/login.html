@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login | Rechago</title>
+<link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="login">
+<div id="nav"></div>
+<main class="container" id="main">
+<div class="card" style="max-width:420px;margin:2rem auto">
+<h1>Rechago</h1><p class="muted">Sign in to manage recharges and your wallet.</p>
+<div class="chips" role="group" aria-label="Mode">
+<button class="chip" id="modeLogin" aria-pressed="true" type="button">Login</button>
+<button class="chip" id="modeSignup" aria-pressed="false" type="button">Create account</button></div>
+<form id="form" novalidate>
+<div id="idBox"><label for="accountId">Account ID</label><input id="accountId" autocomplete="username" placeholder="e.g. RG12345678"></div>
+<div id="nameBox" hidden><label for="displayName">Display name</label><input id="displayName" maxlength="30"></div>
+<label for="password">Password (min 4 characters)</label>
+<input id="password" type="password" autocomplete="current-password">
+<label style="font-weight:400"><input type="checkbox" id="showPw" style="width:auto"> Show password</label>
+<p class="err" id="err" role="alert"></p>
+<button type="submit" id="submitBtn">Login</button></form>
+</div>
+<dialog id="done"><h2>Account created 🎉</h2><p>Your Account ID is</p><p class="price" id="newId"></p><p class="muted">Save it, you need it to log in.</p><div class="row"><button id="copyId" class="secondary" type="button">Copy ID</button><button id="goDash" type="button">Continue</button></div></dialog>
+</main>
+<div class="foot">&copy; Rechago &middot; Payments and recharges in this project are simulated.</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="js/common.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>

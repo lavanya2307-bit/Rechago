@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welcome | Rechago</title>
+<link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="index">
+<div id="nav"></div>
+<main class="container" id="main">
+<div class="splash"><img src="assets/logo.svg" alt="Rechago logo"><h1>Rechago</h1><p class="muted">Recharge. Pay. Done.</p><p><a class="btn" href="login.html">Get started</a></p></div>
+<script>
+// Splash: short delay, then route to Dashboard if the saved session is valid, else Login.
+window.addEventListener('DOMContentLoaded', () => setTimeout(async () => {
+  try { await api('/api/account/' + session.user.id, { noRedirect: true }); location.replace('dashboard.html'); }
+  catch (e) { session.clear(); location.replace('login.html'); }
+}, 1200));
+</script>
+</main>
+<div class="foot">&copy; Rechago &middot; Payments and recharges in this project are simulated.</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="js/common.js"></script>
+
+</body>
+</html>

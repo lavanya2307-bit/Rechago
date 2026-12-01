@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profile | Rechago</title>
+<link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="profile">
+<div id="nav"></div>
+<main class="container" id="main">
+<h1>Profile</h1><div class="card"><p><b>Account ID:</b> <span id="aid"></span></p><p class="muted">Your account ID never changes.</p>
+<form id="form" novalidate><label for="name">Display name</label><input id="name" maxlength="30"><p class="err" id="err" role="alert"></p><button type="submit">Save changes</button></form></div>
+</main>
+<div class="foot">&copy; Rechago &middot; Payments and recharges in this project are simulated.</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="js/common.js"></script>
+<script src="js/profile.js"></script>
+</body>
+</html>
